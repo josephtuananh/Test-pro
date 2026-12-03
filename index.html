@@ -667,7 +667,6 @@
                 if (pronunciation.syllables || data.syllables) {
                     details.push(`Số âm tiết: ${pronunciation.syllables || data.syllables}`);
                 }
-                if (pronunciation.stress) details.push(`Trọng âm: ${pronunciation.stress}`);
                 // if (pronunciation.arpabet) details.push(`ARPABET: ${pronunciation.arpabet}`);
 
                 if (details.length) {
@@ -681,7 +680,8 @@
 
             if (data.attribution || data.source) {
                 const attribution = document.createElement('p');
-                attribution.className = 'attribution'
+                attribution.className = 'attribution';
+                attribution.textContent = [""]
                     .filter(Boolean)
                     .join(' ');
                 resultContent.appendChild(attribution);
