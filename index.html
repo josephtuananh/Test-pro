@@ -681,8 +681,7 @@
 
             if (data.attribution || data.source) {
                 const attribution = document.createElement('p');
-                attribution.className = 'attribution';
-                attribution.textContent = [data.attribution, data.source && `Nguồn: ${data.source}`]
+                attribution.className = 'attribution'
                     .filter(Boolean)
                     .join(' ');
                 resultContent.appendChild(attribution);
